@@ -18,26 +18,26 @@ jobs:
             curl -fsSL --retry 3 "$base/$f" -o "$f"
           done
           sha256sum -c <<'EOF'
-02f461c3fd6f0617cc75cc3159cb3803c25177fa5a37e12950b24fc7d3043888  index.html
-6bcacfecfb401b2301162eb356d7fa9c640efce45a931cd0ae5f2191d7fab239  styles.css
-bbf958534012539f2e7d9fc697bbbd302fb5b0a9778686f93b304190cb6f38b8  favicon.svg
-6d7c9df378d6d212f8eb8ab98a59cb4e4cc73d47ebff3a85cf6a41235c13bc24  credits.html
-04f94260e45b236a1d494766e32588f16db62a314b0fe23b092d0ac5edab8004  assets/hero.webp
-af1cbfd5b295b4d472272ad200eb74f96552b3bcb3371cb34bc29643e749bd76  assets/car-sandero.webp
-02faa1807c981873974a40de73518623c2ba3e749300827eb36f26ae081c988e  assets/car-clio.webp
-d4abb52b8c0dd012d2ac9c62a3fb08f465cde0075d3ec5889d4e7a1910af1180  assets/car-accent.webp
-01eae4bda0325f55cb476e5d8d2f26a0b7a0fac5487504e8428b6d6192d5ca59  assets/car-duster.webp
-ccb51a6ee07a62d9b3e1ed1e9d9c83aeca7e8c0eb14c577930734e3ee7ca03b4  assets/car-golf.webp
-ed49ca89385296a2fcd5bb3b888eefea62ab8b9c24226b03b459845c1d4adfaa  assets/car-mercedes.webp
-6c9081fd00db08800850fa7d214593aa94992be5159e97557aa60197252cb95a  assets/fonts/tajawal-arabic-400.woff2
-4255019c1cd986f7cda7869df69baf72730d61304ae14baba4acfeb13085da54  assets/fonts/tajawal-arabic-500.woff2
-fa5e72326681abee3a4952be582e1c2c2abb27932ef262610c078ce89541f919  assets/fonts/tajawal-arabic-700.woff2
-5fa525682b4805d95c59943bc4405b993dc9e028fd93cb96f4b50911f3b428b7  assets/fonts/tajawal-arabic-800.woff2
-b081f7bf790678b56a2c0502651d6873cbabc09e78fe40655df15f918b1e369b  assets/fonts/tajawal-latin-400.woff2
-9986de5db80ec050300f1cea25d651a5779ae62b91a39b5667ac23d0c7668cbb  assets/fonts/tajawal-latin-500.woff2
-de8f431c146ab1feb612cb7ced0842ae5c4e2f12067d13db0badeca73977200b  assets/fonts/tajawal-latin-700.woff2
-00241262004f96088a827ad4c5d423dbbc0648224e1cd990e5e5ff8e912157c9  assets/fonts/tajawal-latin-800.woff2
-EOF
+          02f461c3fd6f0617cc75cc3159cb3803c25177fa5a37e12950b24fc7d3043888  index.html
+          6bcacfecfb401b2301162eb356d7fa9c640efce45a931cd0ae5f2191d7fab239  styles.css
+          bbf958534012539f2e7d9fc697bbbd302fb5b0a9778686f93b304190cb6f38b8  favicon.svg
+          6d7c9df378d6d212f8eb8ab98a59cb4e4cc73d47ebff3a85cf6a41235c13bc24  credits.html
+          04f94260e45b236a1d494766e32588f16db62a314b0fe23b092d0ac5edab8004  assets/hero.webp
+          af1cbfd5b295b4d472272ad200eb74f96552b3bcb3371cb34bc29643e749bd76  assets/car-sandero.webp
+          02faa1807c981873974a40de73518623c2ba3e749300827eb36f26ae081c988e  assets/car-clio.webp
+          d4abb52b8c0dd012d2ac9c62a3fb08f465cde0075d3ec5889d4e7a1910af1180  assets/car-accent.webp
+          01eae4bda0325f55cb476e5d8d2f26a0b7a0fac5487504e8428b6d6192d5ca59  assets/car-duster.webp
+          ccb51a6ee07a62d9b3e1ed1e9d9c83aeca7e8c0eb14c577930734e3ee7ca03b4  assets/car-golf.webp
+          ed49ca89385296a2fcd5bb3b888eefea62ab8b9c24226b03b459845c1d4adfaa  assets/car-mercedes.webp
+          6c9081fd00db08800850fa7d214593aa94992be5159e97557aa60197252cb95a  assets/fonts/tajawal-arabic-400.woff2
+          4255019c1cd986f7cda7869df69baf72730d61304ae14baba4acfeb13085da54  assets/fonts/tajawal-arabic-500.woff2
+          fa5e72326681abee3a4952be582e1c2c2abb27932ef262610c078ce89541f919  assets/fonts/tajawal-arabic-700.woff2
+          5fa525682b4805d95c59943bc4405b993dc9e028fd93cb96f4b50911f3b428b7  assets/fonts/tajawal-arabic-800.woff2
+          b081f7bf790678b56a2c0502651d6873cbabc09e78fe40655df15f918b1e369b  assets/fonts/tajawal-latin-400.woff2
+          9986de5db80ec050300f1cea25d651a5779ae62b91a39b5667ac23d0c7668cbb  assets/fonts/tajawal-latin-500.woff2
+          de8f431c146ab1feb612cb7ced0842ae5c4e2f12067d13db0badeca73977200b  assets/fonts/tajawal-latin-700.woff2
+          00241262004f96088a827ad4c5d423dbbc0648224e1f3a0eb14c577930734e3ee7ca03b4  assets/fonts/tajawal-latin-800.woff2
+          EOF
       - name: Commit website files
         run: |
           set -euo pipefail
