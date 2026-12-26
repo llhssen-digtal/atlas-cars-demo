@@ -36,7 +36,7 @@ jobs:
           b081f7bf790678b56a2c0502651d6873cbabc09e78fe40655df15f918b1e369b  assets/fonts/tajawal-latin-400.woff2
           9986de5db80ec050300f1cea25d651a5779ae62b91a39b5667ac23d0c7668cbb  assets/fonts/tajawal-latin-500.woff2
           de8f431c146ab1feb612cb7ced0842ae5c4e2f12067d13db0badeca73977200b  assets/fonts/tajawal-latin-700.woff2
-          00241262004f96088a827ad4c5d423dbbc0648224e1f3a0eb14c577930734e3ee7ca03b4  assets/fonts/tajawal-latin-800.woff2
+          00241262004f96088a827ad4c5d423dbbc0648224e1cd990e5e5ff8e912157c9  assets/fonts/tajawal-latin-800.woff2
           EOF
       - name: Commit website files
         run: |
